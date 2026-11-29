@@ -1,6 +1,7 @@
 /******************Add the story ******************/
 const image_profile = [
     ['https://i.ibb.co/3S1hjKR/account1.jpg','zineb'],
+    ['https://i.ibb.co/JcXRPht/account11.jpg','loy'],
     ['https://i.ibb.co/kD6tj9T/account2.jpg','ikram'],
     ['https://i.ibb.co/cx69NJL/account3-1.jpg','amina'],
     ['https://i.ibb.co/Zhc5hHp/account4.jpg','amal'],
@@ -10,7 +11,6 @@ const image_profile = [
     ['https://i.ibb.co/7R0Vzp3/account8.jpg','loy'],
     ['https://i.ibb.co/gvrfhjL/account9.jpg','loy'],
     ['https://i.ibb.co/j8L7FPY/account10.jpg','loy'],
-    ['https://i.ibb.co/JcXRPht/account11.jpg','loy'],
     ['https://i.ibb.co/6WvdZS9/account12.jpg','loy'],
     ['https://i.ibb.co/pJ8thst/account13.jpg','loy'],
     ['https://i.ibb.co/4M3W996/account14.jpg','loy'],

@@ -21,6 +21,7 @@ data fetching tool - [instagrapi](https://github.com/subzeroid/instagrapi)
 - [ ] fetch data from instagram
 - [ ] save the data on the local device
 - [ ] add option to download data to view offline
+- [ ] generate random key to encrypt every connection data
 - [x] not forget that in order to do checkbox like so use `- [ ] and - [x]`
 
 
