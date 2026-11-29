@@ -17,9 +17,7 @@ class liveConnection:
             return False
         self.clientObj = Client()
         try:
-            print(1)
-            await self.clientObj.login_by_sessionid(sessionId)
-            print(2)
+            self.clientObj.login_by_sessionid(sessionId)
         except Exception as e:
             if (e is exceptions.ClientUnauthorizedError):
                 print("wrong sessionid")
@@ -27,7 +25,6 @@ class liveConnection:
             else:
                 print(e.with_traceback()) #unknown error
                 return False
-        print(3)
-        self.userId = self.clientObj.user_block
+        self.userId = self.clientObj.user_id
         print(self.userId)
         return True
